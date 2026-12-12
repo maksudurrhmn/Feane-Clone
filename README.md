@@ -6,9 +6,9 @@ This repository serves as a local or customized clone of the widely used "Feane 
 
 ## 🚀 Live Demo
 
-Although this is a clone, you can view the live demo of the original template for reference:
+Although this is a clone, you can view the live demo:
 
-* [View Original Feane Template Demo](https://themewagon.github.io/feane/)
+* [Feane Template Demo](https://feane-template.vercel.app/)
 
 ## ✨ Features
 

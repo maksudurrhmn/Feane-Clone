@@ -1,4 +1,4 @@
-# Feane Template Clone
+# Feane Clone
 
 A responsive, multi-page HTML5 template clone for restaurant, fast food, and food business websites, originally developed by ThemeWagon and updated to use the latest **Bootstrap 5** framework.
 
